@@ -20,7 +20,6 @@ I’m passionate about combining **technology, business, and innovation** to cre
 ### 🚀 Currently
 - Building and experimenting with **new digital products**
 - Developing **apps and platforms** that solve real-world problems
-- Exploring opportunities in **Project Management & Data Analytics**
 
 ---
 
