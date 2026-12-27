@@ -1,46 +1,25 @@
-# 🚀 Welcome to my GitHub
+# Hi, I'm Saishnu 👋
 
-Hi, I’m **Saishnu Ramesh Kumar** 👋  
-A tech-driven creator and MSc graduate passionate about building impactful digital products.
+I'm a Business and Tech Development Executive at [K.L. Kris Food Industries](https://krisfood.com), a Malaysian cocoa products manufacturer and exporter, based in Kuala Lumpur. I work where business and technology meet, and I build my own products on the side.
 
----
+## 🚀 What I'm building
 
-## 👨‍💻 About Me
-🎓 MSc in Managing Innovation & Information Technology – University of Salford (2025)  
-🎓 BSc in Computer Science – California State University, Fresno (2024)
+- **[Alun](https://github.com/saishnu25/Alun)**: turns a phone or tablet into a live PC side screen and Stream Deck-style button pad, with a drag-and-drop layout editor. Windows, plus a macOS beta.
+- **MailPal for Gmail**: a free Chrome extension that improves Gmail, live on the Chrome Web Store.
 
-I’m passionate about combining **technology, business, and innovation** to create meaningful solutions.
+## 💼 At work
 
-### 💡 My Focus Areas
-- 💻 Full-stack development (React, Next.js, Flutter, Swift, Kotlin)
-- 📊 Data & analytics
-- 🚀 Product building & experimentation
-- 🤖 AI-powered tools and automation
+I look after KrisFood's digital side, including [krisfood.com](https://krisfood.com), Google Workspace and internal tools.
 
-### 🚀 Currently
-- Building and experimenting with **new digital products**
-- Developing **apps and platforms** that solve real-world problems
+## 🧰 Tech I use
 
----
+React · Next.js · TypeScript · Python · SwiftUI · Electron · Supabase · Vercel
 
-## 🛠️ What I’m Working On
-- ⚡ Personal portfolio: https://www.saishnu.com/
-- 🏋️‍♂️ Fitness & tracking app concepts
-- 🧠 AI-integrated tools and workflows
-- 🥤 Consumer product innovation
+## 🎓 Education
 
----
+- MSc Managing Innovation & Information Technology (Distinction), University of Salford, 2025
+- BSc Computer Science, California State University, Fresno, 2024
 
-## 🌱 Mindset
+## 📫 Connect
 
-I believe in:
-- Continuous learning
-- Iteration over perfection
-- Creating things that actually matter
-
----
-
-## 📫 Let’s Connect
-- 📧 Email: saishnu2503@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/saishnu25/
-- 🌐 Website: https://www.saishnu.com/
+[Website](https://www.saishnu.com/) · [LinkedIn](https://www.linkedin.com/in/saishnu/) · [Email](mailto:saishnu2503@gmail.com)
